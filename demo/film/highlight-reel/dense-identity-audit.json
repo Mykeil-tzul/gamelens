@@ -1,0 +1,995 @@
+{
+  "players": {
+    "White 12": {
+      "visible": 53,
+      "matched": 51,
+      "missed": 0,
+      "ambiguous": 2,
+      "switches": 0,
+      "across_ambiguity": 0,
+      "gaps": 0
+    },
+    "White 2": {
+      "visible": 67,
+      "matched": 64,
+      "missed": 0,
+      "ambiguous": 3,
+      "switches": 0,
+      "across_ambiguity": 1,
+      "gaps": 0
+    }
+  },
+  "observations": [
+    {
+      "frame": 0,
+      "player": "White 12",
+      "status": "out",
+      "track_id": null
+    },
+    {
+      "frame": 0,
+      "player": "White 2",
+      "status": "matched",
+      "track_id": 2
+    },
+    {
+      "frame": 1,
+      "player": "White 12",
+      "status": "out",
+      "track_id": null
+    },
+    {
+      "frame": 1,
+      "player": "White 2",
+      "status": "matched",
+      "track_id": 2
+    },
+    {
+      "frame": 2,
+      "player": "White 12",
+      "status": "out",
+      "track_id": null
+    },
+    {
+      "frame": 2,
+      "player": "White 2",
+      "status": "matched",
+      "track_id": 2
+    },
+    {
+      "frame": 3,
+      "player": "White 12",
+      "status": "out",
+      "track_id": null
+    },
+    {
+      "frame": 3,
+      "player": "White 2",
+      "status": "matched",
+      "track_id": 2
+    },
+    {
+      "frame": 4,
+      "player": "White 12",
+      "status": "out",
+      "track_id": null
+    },
+    {
+      "frame": 4,
+      "player": "White 2",
+      "status": "matched",
+      "track_id": 2
+    },
+    {
+      "frame": 5,
+      "player": "White 12",
+      "status": "out",
+      "track_id": null
+    },
+    {
+      "frame": 5,
+      "player": "White 2",
+      "status": "matched",
+      "track_id": 2
+    },
+    {
+      "frame": 6,
+      "player": "White 12",
+      "status": "out",
+      "track_id": null
+    },
+    {
+      "frame": 6,
+      "player": "White 2",
+      "status": "matched",
+      "track_id": 2
+    },
+    {
+      "frame": 7,
+      "player": "White 12",
+      "status": "out",
+      "track_id": null
+    },
+    {
+      "frame": 7,
+      "player": "White 2",
+      "status": "matched",
+      "track_id": 2
+    },
+    {
+      "frame": 8,
+      "player": "White 12",
+      "status": "out",
+      "track_id": null
+    },
+    {
+      "frame": 8,
+      "player": "White 2",
+      "status": "matched",
+      "track_id": 2
+    },
+    {
+      "frame": 9,
+      "player": "White 12",
+      "status": "out",
+      "track_id": null
+    },
+    {
+      "frame": 9,
+      "player": "White 2",
+      "status": "matched",
+      "track_id": 2
+    },
+    {
+      "frame": 10,
+      "player": "White 12",
+      "status": "out",
+      "track_id": null
+    },
+    {
+      "frame": 10,
+      "player": "White 2",
+      "status": "matched",
+      "track_id": 2
+    },
+    {
+      "frame": 11,
+      "player": "White 12",
+      "status": "out",
+      "track_id": null
+    },
+    {
+      "frame": 11,
+      "player": "White 2",
+      "status": "matched",
+      "track_id": 2
+    },
+    {
+      "frame": 12,
+      "player": "White 12",
+      "status": "out",
+      "track_id": null
+    },
+    {
+      "frame": 12,
+      "player": "White 2",
+      "status": "matched",
+      "track_id": 2
+    },
+    {
+      "frame": 13,
+      "player": "White 12",
+      "status": "out",
+      "track_id": null
+    },
+    {
+      "frame": 13,
+      "player": "White 2",
+      "status": "matched",
+      "track_id": 2
+    },
+    {
+      "frame": 14,
+      "player": "White 12",
+      "status": "out",
+      "track_id": null
+    },
+    {
+      "frame": 14,
+      "player": "White 2",
+      "status": "matched",
+      "track_id": 2
+    },
+    {
+      "frame": 15,
+      "player": "White 12",
+      "status": "out",
+      "track_id": null
+    },
+    {
+      "frame": 15,
+      "player": "White 2",
+      "status": "matched",
+      "track_id": 2
+    },
+    {
+      "frame": 16,
+      "player": "White 12",
+      "status": "out",
+      "track_id": null
+    },
+    {
+      "frame": 16,
+      "player": "White 2",
+      "status": "matched",
+      "track_id": 2
+    },
+    {
+      "frame": 17,
+      "player": "White 12",
+      "status": "out",
+      "track_id": null
+    },
+    {
+      "frame": 17,
+      "player": "White 2",
+      "status": "matched",
+      "track_id": 2
+    },
+    {
+      "frame": 18,
+      "player": "White 12",
+      "status": "out",
+      "track_id": null
+    },
+    {
+      "frame": 18,
+      "player": "White 2",
+      "status": "matched",
+      "track_id": 2
+    },
+    {
+      "frame": 19,
+      "player": "White 12",
+      "status": "out",
+      "track_id": null
+    },
+    {
+      "frame": 19,
+      "player": "White 2",
+      "status": "matched",
+      "track_id": 2
+    },
+    {
+      "frame": 20,
+      "player": "White 12",
+      "status": "out",
+      "track_id": null
+    },
+    {
+      "frame": 20,
+      "player": "White 2",
+      "status": "matched",
+      "track_id": 2
+    },
+    {
+      "frame": 21,
+      "player": "White 12",
+      "status": "out",
+      "track_id": null
+    },
+    {
+      "frame": 21,
+      "player": "White 2",
+      "status": "matched",
+      "track_id": 2
+    },
+    {
+      "frame": 22,
+      "player": "White 12",
+      "status": "out",
+      "track_id": null
+    },
+    {
+      "frame": 22,
+      "player": "White 2",
+      "status": "matched",
+      "track_id": 2
+    },
+    {
+      "frame": 23,
+      "player": "White 12",
+      "status": "out",
+      "track_id": null
+    },
+    {
+      "frame": 23,
+      "player": "White 2",
+      "status": "matched",
+      "track_id": 2
+    },
+    {
+      "frame": 24,
+      "player": "White 12",
+      "status": "uncertain",
+      "track_id": null
+    },
+    {
+      "frame": 24,
+      "player": "White 2",
+      "status": "matched",
+      "track_id": 2
+    },
+    {
+      "frame": 25,
+      "player": "White 12",
+      "status": "uncertain",
+      "track_id": null
+    },
+    {
+      "frame": 25,
+      "player": "White 2",
+      "status": "ambiguous",
+      "track_id": null
+    },
+    {
+      "frame": 26,
+      "player": "White 12",
+      "status": "uncertain",
+      "track_id": null
+    },
+    {
+      "frame": 26,
+      "player": "White 2",
+      "status": "matched",
+      "track_id": 2
+    },
+    {
+      "frame": 27,
+      "player": "White 12",
+      "status": "matched",
+      "track_id": 38
+    },
+    {
+      "frame": 27,
+      "player": "White 2",
+      "status": "matched",
+      "track_id": 2
+    },
+    {
+      "frame": 28,
+      "player": "White 12",
+      "status": "matched",
+      "track_id": 38
+    },
+    {
+      "frame": 28,
+      "player": "White 2",
+      "status": "matched",
+      "track_id": 2
+    },
+    {
+      "frame": 29,
+      "player": "White 12",
+      "status": "matched",
+      "track_id": 38
+    },
+    {
+      "frame": 29,
+      "player": "White 2",
+      "status": "matched",
+      "track_id": 2
+    },
+    {
+      "frame": 30,
+      "player": "White 12",
+      "status": "matched",
+      "track_id": 38
+    },
+    {
+      "frame": 30,
+      "player": "White 2",
+      "status": "matched",
+      "track_id": 2
+    },
+    {
+      "frame": 31,
+      "player": "White 12",
+      "status": "matched",
+      "track_id": 38
+    },
+    {
+      "frame": 31,
+      "player": "White 2",
+      "status": "ambiguous",
+      "track_id": null
+    },
+    {
+      "frame": 32,
+      "player": "White 12",
+      "status": "matched",
+      "track_id": 38
+    },
+    {
+      "frame": 32,
+      "player": "White 2",
+      "status": "matched",
+      "track_id": 2
+    },
+    {
+      "frame": 33,
+      "player": "White 12",
+      "status": "matched",
+      "track_id": 38
+    },
+    {
+      "frame": 33,
+      "player": "White 2",
+      "status": "ambiguous",
+      "track_id": null
+    },
+    {
+      "frame": 34,
+      "player": "White 12",
+      "status": "matched",
+      "track_id": 38
+    },
+    {
+      "frame": 34,
+      "player": "White 2",
+      "status": "matched",
+      "track_id": 12,
+      "id_changed": true
+    },
+    {
+      "frame": 35,
+      "player": "White 12",
+      "status": "matched",
+      "track_id": 38
+    },
+    {
+      "frame": 35,
+      "player": "White 2",
+      "status": "matched",
+      "track_id": 12
+    },
+    {
+      "frame": 36,
+      "player": "White 12",
+      "status": "matched",
+      "track_id": 38
+    },
+    {
+      "frame": 36,
+      "player": "White 2",
+      "status": "matched",
+      "track_id": 12
+    },
+    {
+      "frame": 37,
+      "player": "White 12",
+      "status": "matched",
+      "track_id": 38
+    },
+    {
+      "frame": 37,
+      "player": "White 2",
+      "status": "matched",
+      "track_id": 12
+    },
+    {
+      "frame": 38,
+      "player": "White 12",
+      "status": "matched",
+      "track_id": 38
+    },
+    {
+      "frame": 38,
+      "player": "White 2",
+      "status": "matched",
+      "track_id": 12
+    },
+    {
+      "frame": 39,
+      "player": "White 12",
+      "status": "matched",
+      "track_id": 38
+    },
+    {
+      "frame": 39,
+      "player": "White 2",
+      "status": "matched",
+      "track_id": 12
+    },
+    {
+      "frame": 40,
+      "player": "White 12",
+      "status": "matched",
+      "track_id": 38
+    },
+    {
+      "frame": 40,
+      "player": "White 2",
+      "status": "matched",
+      "track_id": 12
+    },
+    {
+      "frame": 41,
+      "player": "White 12",
+      "status": "matched",
+      "track_id": 38
+    },
+    {
+      "frame": 41,
+      "player": "White 2",
+      "status": "matched",
+      "track_id": 12
+    },
+    {
+      "frame": 42,
+      "player": "White 12",
+      "status": "matched",
+      "track_id": 38
+    },
+    {
+      "frame": 42,
+      "player": "White 2",
+      "status": "matched",
+      "track_id": 12
+    },
+    {
+      "frame": 43,
+      "player": "White 12",
+      "status": "matched",
+      "track_id": 38
+    },
+    {
+      "frame": 43,
+      "player": "White 2",
+      "status": "matched",
+      "track_id": 12
+    },
+    {
+      "frame": 44,
+      "player": "White 12",
+      "status": "matched",
+      "track_id": 38
+    },
+    {
+      "frame": 44,
+      "player": "White 2",
+      "status": "matched",
+      "track_id": 12
+    },
+    {
+      "frame": 45,
+      "player": "White 12",
+      "status": "matched",
+      "track_id": 38
+    },
+    {
+      "frame": 45,
+      "player": "White 2",
+      "status": "matched",
+      "track_id": 12
+    },
+    {
+      "frame": 46,
+      "player": "White 12",
+      "status": "matched",
+      "track_id": 38
+    },
+    {
+      "frame": 46,
+      "player": "White 2",
+      "status": "matched",
+      "track_id": 12
+    },
+    {
+      "frame": 47,
+      "player": "White 12",
+      "status": "matched",
+      "track_id": 38
+    },
+    {
+      "frame": 47,
+      "player": "White 2",
+      "status": "matched",
+      "track_id": 12
+    },
+    {
+      "frame": 48,
+      "player": "White 12",
+      "status": "matched",
+      "track_id": 38
+    },
+    {
+      "frame": 48,
+      "player": "White 2",
+      "status": "matched",
+      "track_id": 12
+    },
+    {
+      "frame": 49,
+      "player": "White 12",
+      "status": "matched",
+      "track_id": 38
+    },
+    {
+      "frame": 49,
+      "player": "White 2",
+      "status": "matched",
+      "track_id": 12
+    },
+    {
+      "frame": 50,
+      "player": "White 12",
+      "status": "matched",
+      "track_id": 38
+    },
+    {
+      "frame": 50,
+      "player": "White 2",
+      "status": "matched",
+      "track_id": 12
+    },
+    {
+      "frame": 51,
+      "player": "White 12",
+      "status": "matched",
+      "track_id": 38
+    },
+    {
+      "frame": 51,
+      "player": "White 2",
+      "status": "matched",
+      "track_id": 12
+    },
+    {
+      "frame": 52,
+      "player": "White 12",
+      "status": "matched",
+      "track_id": 38
+    },
+    {
+      "frame": 52,
+      "player": "White 2",
+      "status": "matched",
+      "track_id": 12
+    },
+    {
+      "frame": 53,
+      "player": "White 12",
+      "status": "matched",
+      "track_id": 38
+    },
+    {
+      "frame": 53,
+      "player": "White 2",
+      "status": "matched",
+      "track_id": 12
+    },
+    {
+      "frame": 54,
+      "player": "White 12",
+      "status": "matched",
+      "track_id": 38
+    },
+    {
+      "frame": 54,
+      "player": "White 2",
+      "status": "matched",
+      "track_id": 12
+    },
+    {
+      "frame": 55,
+      "player": "White 12",
+      "status": "matched",
+      "track_id": 38
+    },
+    {
+      "frame": 55,
+      "player": "White 2",
+      "status": "matched",
+      "track_id": 12
+    },
+    {
+      "frame": 56,
+      "player": "White 12",
+      "status": "ambiguous",
+      "track_id": null
+    },
+    {
+      "frame": 56,
+      "player": "White 2",
+      "status": "matched",
+      "track_id": 12
+    },
+    {
+      "frame": 57,
+      "player": "White 12",
+      "status": "matched",
+      "track_id": 38
+    },
+    {
+      "frame": 57,
+      "player": "White 2",
+      "status": "matched",
+      "track_id": 12
+    },
+    {
+      "frame": 58,
+      "player": "White 12",
+      "status": "matched",
+      "track_id": 38
+    },
+    {
+      "frame": 58,
+      "player": "White 2",
+      "status": "matched",
+      "track_id": 12
+    },
+    {
+      "frame": 59,
+      "player": "White 12",
+      "status": "matched",
+      "track_id": 38
+    },
+    {
+      "frame": 59,
+      "player": "White 2",
+      "status": "matched",
+      "track_id": 12
+    },
+    {
+      "frame": 60,
+      "player": "White 12",
+      "status": "matched",
+      "track_id": 38
+    },
+    {
+      "frame": 60,
+      "player": "White 2",
+      "status": "matched",
+      "track_id": 12
+    },
+    {
+      "frame": 61,
+      "player": "White 12",
+      "status": "matched",
+      "track_id": 38
+    },
+    {
+      "frame": 61,
+      "player": "White 2",
+      "status": "matched",
+      "track_id": 12
+    },
+    {
+      "frame": 62,
+      "player": "White 12",
+      "status": "matched",
+      "track_id": 38
+    },
+    {
+      "frame": 62,
+      "player": "White 2",
+      "status": "matched",
+      "track_id": 12
+    },
+    {
+      "frame": 63,
+      "player": "White 12",
+      "status": "matched",
+      "track_id": 38
+    },
+    {
+      "frame": 63,
+      "player": "White 2",
+      "status": "matched",
+      "track_id": 12
+    },
+    {
+      "frame": 64,
+      "player": "White 12",
+      "status": "matched",
+      "track_id": 38
+    },
+    {
+      "frame": 64,
+      "player": "White 2",
+      "status": "matched",
+      "track_id": 12
+    },
+    {
+      "frame": 65,
+      "player": "White 12",
+      "status": "matched",
+      "track_id": 38
+    },
+    {
+      "frame": 65,
+      "player": "White 2",
+      "status": "matched",
+      "track_id": 12
+    },
+    {
+      "frame": 66,
+      "player": "White 12",
+      "status": "matched",
+      "track_id": 38
+    },
+    {
+      "frame": 66,
+      "player": "White 2",
+      "status": "matched",
+      "track_id": 12
+    },
+    {
+      "frame": 67,
+      "player": "White 12",
+      "status": "ambiguous",
+      "track_id": null
+    },
+    {
+      "frame": 67,
+      "player": "White 2",
+      "status": "out",
+      "track_id": null
+    },
+    {
+      "frame": 68,
+      "player": "White 12",
+      "status": "matched",
+      "track_id": 38
+    },
+    {
+      "frame": 68,
+      "player": "White 2",
+      "status": "out",
+      "track_id": null
+    },
+    {
+      "frame": 69,
+      "player": "White 12",
+      "status": "matched",
+      "track_id": 38
+    },
+    {
+      "frame": 69,
+      "player": "White 2",
+      "status": "out",
+      "track_id": null
+    },
+    {
+      "frame": 70,
+      "player": "White 12",
+      "status": "matched",
+      "track_id": 38
+    },
+    {
+      "frame": 70,
+      "player": "White 2",
+      "status": "out",
+      "track_id": null
+    },
+    {
+      "frame": 71,
+      "player": "White 12",
+      "status": "matched",
+      "track_id": 38
+    },
+    {
+      "frame": 71,
+      "player": "White 2",
+      "status": "out",
+      "track_id": null
+    },
+    {
+      "frame": 72,
+      "player": "White 12",
+      "status": "matched",
+      "track_id": 38
+    },
+    {
+      "frame": 72,
+      "player": "White 2",
+      "status": "out",
+      "track_id": null
+    },
+    {
+      "frame": 73,
+      "player": "White 12",
+      "status": "matched",
+      "track_id": 38
+    },
+    {
+      "frame": 73,
+      "player": "White 2",
+      "status": "out",
+      "track_id": null
+    },
+    {
+      "frame": 74,
+      "player": "White 12",
+      "status": "matched",
+      "track_id": 38
+    },
+    {
+      "frame": 74,
+      "player": "White 2",
+      "status": "out",
+      "track_id": null
+    },
+    {
+      "frame": 75,
+      "player": "White 12",
+      "status": "matched",
+      "track_id": 38
+    },
+    {
+      "frame": 75,
+      "player": "White 2",
+      "status": "out",
+      "track_id": null
+    },
+    {
+      "frame": 76,
+      "player": "White 12",
+      "status": "matched",
+      "track_id": 38
+    },
+    {
+      "frame": 76,
+      "player": "White 2",
+      "status": "out",
+      "track_id": null
+    },
+    {
+      "frame": 77,
+      "player": "White 12",
+      "status": "matched",
+      "track_id": 38
+    },
+    {
+      "frame": 77,
+      "player": "White 2",
+      "status": "out",
+      "track_id": null
+    },
+    {
+      "frame": 78,
+      "player": "White 12",
+      "status": "matched",
+      "track_id": 38
+    },
+    {
+      "frame": 78,
+      "player": "White 2",
+      "status": "out",
+      "track_id": null
+    },
+    {
+      "frame": 79,
+      "player": "White 12",
+      "status": "matched",
+      "track_id": 38
+    },
+    {
+      "frame": 79,
+      "player": "White 2",
+      "status": "out",
+      "track_id": null
+    }
+  ],
+  "method": {
+    "frames": 80,
+    "fps": 15,
+    "players": 2,
+    "reviewer": "Assistant visual review of all original-film frames; no second reviewer",
+    "scope": "Dense torso-point diagnostic on the existing development clip, not box-based MOT evaluation",
+    "clip_sha256": "7e91aec387e2d9c8ab3c677999bdcaf0b6196127e54ae18abbb1b85499a1b550",
+    "labels_sha256": "2da4932246f344ee9908bf51cddacd998a1e4efa3e501ddd4d2f46726697d955",
+    "coordinate_notes": "Torso points hand-selected from half-resolution contact sheets and scaled by two. White 12 entry frames 24\u201326 remain uncertain."
+  }
+}

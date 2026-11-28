@@ -120,12 +120,12 @@ button{font:inherit;padding:.65rem 1rem;margin:.9rem .45rem 0 0;border:0;border-
 </section>
 <section id="identity-audit">
 <h2>Follow a jersey through the featured possession</h2>
-<p>I marked two jerseys from the opening to the end of the 5.3-second highlight. The audit samples every six frames, the final frame, and extra frames around the screen. It shows where overlapping boxes make identity hard to score.</p>
+<p>I marked two jerseys from the opening to the end of the 5.3-second highlight. The expanded audit labels all 80 frames for two jerseys. These assistant-reviewed torso points show where overlapping boxes make identity hard to score. A second reviewer and full-team box labels are still needed; these are not standard MOT scores.</p>
 <div class="audit-wrap"><table><thead><tr><th>Jersey</th><th>Visible labels</th><th>Unique matches</th><th>Missed</th><th>Ambiguous</th><th>Clear switches</th><th>Changes across overlap</th></tr></thead><tbody id="audit-results"></tbody></table></div>
 <p id="audit-status" role="status"></p>
 <button type="button" data-audit-frame="32">Inspect before the change · 2.13s</button>
 <button type="button" data-audit-frame="34">Inspect after the change · 2.27s</button>
-<p><a href="film/highlight-reel/identity-labels.csv">Download jersey labels</a> · <a href="film/highlight-reel/identity-audit.json">Open per-frame results</a></p>
+<p><a href="film/highlight-reel/dense-identity-labels.csv">Download jersey labels</a> · <a href="film/highlight-reel/dense-identity-audit.json">Open per-frame results</a></p>
 </section>
 <p>Pickup footage by Sgt. Grayson Cavaliere, U.S. Army National Guard. <a href="https://www.dvidshub.net/video/1023660/us-indian-army-soldiers-build-camaraderie-through-basketball-during-yudh-abhyas-2026">Original footage</a></p>
 </main>
@@ -146,7 +146,7 @@ for (const clip of document.querySelectorAll('.clip')) {
 }
 
 const loadAudit = async () => {
-  const response = await fetch('film/highlight-reel/identity-audit.json');
+  const response = await fetch('film/highlight-reel/dense-identity-audit.json');
   if (!response.ok) throw new Error('Audit unavailable');
   const {players} = await response.json();
   for (const [player, row] of Object.entries(players)) {

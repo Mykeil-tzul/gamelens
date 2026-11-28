@@ -97,3 +97,9 @@ The model used here has SHA-256 `c5c2d13e59ae883e6af3b45daea64af4833a4951c92d116
 ## Footage credit
 
 The outdoor pickup benchmark is a silent, resized excerpt beginning at 15.35 seconds in [U.S., Indian Army Soldiers build camaraderie through basketball during Yudh Abhyas 2026](https://www.dvidshub.net/video/1023660/us-indian-army-soldiers-build-camaraderie-through-basketball-during-yudh-abhyas-2026), filmed by Sgt. Grayson Cavaliere, U.S. Army National Guard. [Wikimedia Commons identifies it as public domain in the United States](https://commons.wikimedia.org/wiki/File:U_S_,_Indian_Army_Soldiers_build_camaraderie_through_basketball_during_Yudh_Abhyas_2026_(1023660).webm).
+
+## Dense featured-clip audit
+
+The expanded diagnostic covers **all 80 frames for two jerseys**, giving 160 identity-state labels. White 2 has 67 visible labels: 64 unique matches and three ambiguous overlaps. White 12 has 53 visible labels: 51 unique matches and two ambiguous overlaps. Neither has a missed torso point or clear identity switch; White 2 changes ID once across an ambiguous overlap. Remaining labels record out-of-frame or uncertain states.
+
+These are assistant-reviewed points on an existing development clip, with no second reviewer. They are not independent ground truth or full-team MOT metrics. The original sampled audit remains available. The page shows the dense audit and links its labels and per-frame results.

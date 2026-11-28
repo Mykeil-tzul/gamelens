@@ -6,7 +6,7 @@ Choose a new possession before looking at tracker outputs. Record the clip hash,
 
 Match predictions to ground-truth boxes using a fixed IoU threshold and one-to-one assignment. Report detection precision/recall, identity switches, fragments, missed frames, and annotation coverage separately. Do not mix the current torso-point sampled audit with standard box-based MOT metrics. Its counts are a different diagnostic.
 
-No new human labels or full-possession score are included in this release. Existing audit results remain unchanged.
+A dense assistant-reviewed two-jersey diagnostic now accompanies the original sampled audit. It covers every frame of the existing featured clip. Independent second review and full-team box labels remain pending.
 
 ## Independent ReplayGPT questions
 
